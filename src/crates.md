@@ -369,17 +369,6 @@
 [wasmarin-url]: https://crates.io/crates/wasmarin
 
 
-## https://github.com/senees
-
-| Name           | Version                                             |Description                                 |
-|----------------|-----------------------------------------------------|--------------------------------------------|
-| [dec‑number]   | [![dec‑number][dec-number-badge]][dec-number-url]   | Decimal Floating Point Arithmetic for Rust |
-
-[dec‑number]: https://github.com/senees/decNumber.rs.git
-[dec-number-badge]: https://img.shields.io/crates/v/dec-number.svg
-[dec-number-url]: https://crates.io/crates/dec-number
-
-
 ## https://github.com/wisbery
 
 | Name                 | Version                                                           |Description                                                             |
