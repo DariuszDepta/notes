@@ -232,6 +232,7 @@
 | [anypdf]                      | [![anypdf][anypdf-badge]][anypdf-url]                                                        | Any file to PDF converter                                     |
 | [arrows‑svg]                  | [![arrows‑svg][arrows-svg-badge]][arrows-svg-url]                                            | SVG arrow generator                                           |
 | [biff]                        | [![biff][biff-badge]][biff-url]                                                              | Byte by byte file comparator                                  |
+| [bin2bcd]                     | [![bin2bcd][bin2bcd-badge]][bin2bcd-url]                                                     | Binary-BCD-Binary conversion using double-dabble algorithm    |
 | [clars]                       | [![clars][clars-badge]][clars-url]                                                           | Command-line arguments resolver                               |
 | [cli‑assert]                  | [![cli‑assert][cli-assert-badge]][cli-assert-url]                                            | Testing command-line applications                             |
 | [coverio]                     | [![coverio][coverio-badge]][coverio-url]                                                     | Better coverage badges for crates                             |
@@ -275,6 +276,10 @@
 [biff]: https://github.com/EngosSoftware/biff.git
 [biff-badge]: https://img.shields.io/crates/v/biff.svg
 [biff-url]: https://crates.io/crates/biff
+
+[bin2bcd]: https://github.com/EngosSoftware/double-dabble.git
+[bin2bcd-badge]: https://img.shields.io/crates/v/bin2bcd.svg
+[bin2bcd-url]: https://crates.io/crates/bin2bcd
 
 [clars]: https://github.com/EngosSoftware/clars.git
 [clars-badge]: https://img.shields.io/crates/v/clars.svg
@@ -373,13 +378,8 @@
 
 | Name                 | Version                                                           |Description                                                             |
 |----------------------|-------------------------------------------------------------------|------------------------------------------------------------------------|
-| [bin2bcd]            | [![bin2bcd][bin2bcd-badge]][bin2bcd-url]                          | Binary-BCD-Binary conversion using double-dabble algorithm             |
 | [dec‑number‑sys]     | [![dec‑number‑sys][dec-number-sys-badge]][dec-number-sys-url]     | Rust bindings for The decNumber C library by IBM Fellow Mike Cowlishaw |
 | [secel]              | [![secel][secel-badge]][secel-url]                                | SECEL parser                                                           |
-
-[bin2bcd]: https://github.com/wisbery/double-dabble.git
-[bin2bcd-badge]: https://img.shields.io/crates/v/bin2bcd.svg
-[bin2bcd-url]: https://crates.io/crates/bin2bcd
 
 [dec‑number‑sys]: https://github.com/wisbery/dec-number-sys.git
 [dec-number-sys-badge]: https://img.shields.io/crates/v/dec-number-sys.svg
