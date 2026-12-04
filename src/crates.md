@@ -236,6 +236,7 @@
 | [clars]                       | [![clars][clars-badge]][clars-url]                                                           | Command-line arguments resolver                               |
 | [cli‑assert]                  | [![cli‑assert][cli-assert-badge]][cli-assert-url]                                            | Testing command-line applications                             |
 | [coverio]                     | [![coverio][coverio-badge]][coverio-url]                                                     | Better coverage badges for crates                             |
+| [dagis]                       | [![dagis][dagis-badge]][dagis-url]                                                           | A fast directed acyclic graph (DAG) checker                   |
 | [decimus]                     | [![decimus][decimus-badge]][decimus-url]                                                     | Decimal Floating-Point Math Library for Rust                  |
 | [dfp‑number]                  | [![dfp‑number][dfp-number-badge]][dfp-number-url]                                            | Decimal floating-point arithmetic for Rust                    |
 | [dfp‑number‑sys]              | [![dfp‑number‑sys][dfp-number-sys-badge]][dfp-number-sys-url]                                | Rust bindings for Intel® Decimal Floating-Point Math Library  |
@@ -292,6 +293,10 @@
 [coverio]: https://github.com/EngosSoftware/coverio.git
 [coverio-badge]: https://img.shields.io/crates/v/coverio.svg
 [coverio-url]: https://crates.io/crates/coverio
+
+[dagis]: https://github.com/EngosSoftware/dagis.git
+[dagis-badge]: https://img.shields.io/crates/v/dagis.svg
+[dagis-url]: https://crates.io/crates/dagis
 
 [decimus]: https://github.com/EngosSoftware/decimus.git
 [decimus-badge]: https://img.shields.io/crates/v/decimus.svg
