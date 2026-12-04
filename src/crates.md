@@ -225,38 +225,39 @@
 
 ## https://github.com/EngosSoftware
 
-| Name                          | Version                                                                                      |Description                                                    |
-|-------------------------------|----------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-| [anch]                        | [![anch][anch-badge]][anch-url]                                                              | Anotated characters                                           |
-| [antex]                       | [![antex][antex-badge]][antex-url]                                                           | Styled text and tree in terminal                              |
-| [anypdf]                      | [![anypdf][anypdf-badge]][anypdf-url]                                                        | Any file to PDF converter                                     |
-| [arrows‑svg]                  | [![arrows‑svg][arrows-svg-badge]][arrows-svg-url]                                            | SVG arrow generator                                           |
-| [biff]                        | [![biff][biff-badge]][biff-url]                                                              | Byte by byte file comparator                                  |
-| [bin2bcd]                     | [![bin2bcd][bin2bcd-badge]][bin2bcd-url]                                                     | Binary-BCD-Binary conversion using double-dabble algorithm    |
-| [clars]                       | [![clars][clars-badge]][clars-url]                                                           | Command-line arguments resolver                               |
-| [cli‑assert]                  | [![cli‑assert][cli-assert-badge]][cli-assert-url]                                            | Testing command-line applications                             |
-| [coverio]                     | [![coverio][coverio-badge]][coverio-url]                                                     | Better coverage badges for crates                             |
-| [dagis]                       | [![dagis][dagis-badge]][dagis-url]                                                           | A fast directed acyclic graph (DAG) checker                   |
-| [decimus]                     | [![decimus][decimus-badge]][decimus-url]                                                     | Decimal Floating-Point Math Library for Rust                  |
-| [dfp‑number]                  | [![dfp‑number][dfp-number-badge]][dfp-number-url]                                            | Decimal floating-point arithmetic for Rust                    |
-| [dfp‑number‑sys]              | [![dfp‑number‑sys][dfp-number-sys-badge]][dfp-number-sys-url]                                | Rust bindings for Intel® Decimal Floating-Point Math Library  |
-| [diml]                        | [![diml][diml-badge]][diml-url]                                                              | DIML parser                                                   |
-| [domrs]                       | [![domrs][domrs-badge]][domrs-url]                                                           | Document builder and serializer                               |
-| [exit‑with]                   | [![exit‑with][exit-with-badge]][exit-with-url]                                               | Exit with code, stdout & stderr                               |
-| [htop]                        | [![htop][htop-badge]][htop-url]                                                              | HTML to PDF converter                                         |
-| [kivi]                        | [![kivi][kivi-badge]][kivi-url]                                                              | Key-value pair with key and value in separate lines           |
-| [magg]                        | [![magg][magg-badge]][magg-url]                                                              | Opinionated tools for Rust devs                               |
-| [mdbook‑yapp]                 | [![mdbook‑yapp][mdbook-yapp-badge]][mdbook-yapp-url]                                         | mdBook preprocessor for simple text replacements              |
-| [myers]                       | [![myers][myers-badge]][myers-url]                                                           | A file comparison program                                     |
-| [normalized‑line‑endings]     | [![normalized‑line‑endings][normalized-line-endings-badge]][normalized-line-endings-url]     | Line endings normalizer                                       |
-| [palindronum]                 | [![palindronum][palindronum-badge]][palindronum-url]                                         | Number palindromes                                            |
-| [renumber]                    | [![renumber][renumber-badge]][renumber-url]                                                  | Renumber Rust tests or benchmarks                             |
-| [scidec]                      | [![scidec][scidec-badge]][scidec-url]                                                        | Scientific number converter                                   |
-| [sedi]                        | [![sedi][sedi-badge]][sedi-url]                                                              | Inplace stream editor                                         |
-| [task‑commander]              | [![task‑commander][task-commander-badge]][task-commander-url]                                | TaskCommander                                                 |
-| [tokens]                      | [![tokens][tokens-badge]][tokens-url]                                                        | Whitespace and quoted-strings tokenizer                       |
-| [univer]                      | [![univer][univer-badge]][univer-url]                                                        | Unified versions publisher                                    |
-| [wasmarin]                    | [![wasmarin][wasmarin-badge]][wasmarin-url]                                                  | WebAssembly runtime for decision contracts                    |
+| Name                          | Version                                                                                      |Description                                                             |
+|-------------------------------|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
+| [anch]                        | [![anch][anch-badge]][anch-url]                                                              | Anotated characters                                                    |
+| [antex]                       | [![antex][antex-badge]][antex-url]                                                           | Styled text and tree in terminal                                       |
+| [anypdf]                      | [![anypdf][anypdf-badge]][anypdf-url]                                                        | Any file to PDF converter                                              |
+| [arrows‑svg]                  | [![arrows‑svg][arrows-svg-badge]][arrows-svg-url]                                            | SVG arrow generator                                                    |
+| [biff]                        | [![biff][biff-badge]][biff-url]                                                              | Byte by byte file comparator                                           |
+| [bin2bcd]                     | [![bin2bcd][bin2bcd-badge]][bin2bcd-url]                                                     | Binary-BCD-Binary conversion using double-dabble algorithm             |
+| [clars]                       | [![clars][clars-badge]][clars-url]                                                           | Command-line arguments resolver                                        |
+| [cli‑assert]                  | [![cli‑assert][cli-assert-badge]][cli-assert-url]                                            | Testing command-line applications                                      |
+| [coverio]                     | [![coverio][coverio-badge]][coverio-url]                                                     | Better coverage badges for crates                                      |
+| [dagis]                       | [![dagis][dagis-badge]][dagis-url]                                                           | A fast directed acyclic graph (DAG) checker                            |
+| [dec‑number‑sys]              | [![dec‑number‑sys][dec-number-sys-badge]][dec-number-sys-url]                                | Rust bindings for The decNumber C library by IBM Fellow Mike Cowlishaw |
+| [decimus]                     | [![decimus][decimus-badge]][decimus-url]                                                     | Decimal Floating-Point Math Library for Rust                           |
+| [dfp‑number]                  | [![dfp‑number][dfp-number-badge]][dfp-number-url]                                            | Decimal floating-point arithmetic for Rust                             |
+| [dfp‑number‑sys]              | [![dfp‑number‑sys][dfp-number-sys-badge]][dfp-number-sys-url]                                | Rust bindings for Intel® Decimal Floating-Point Math Library           |
+| [diml]                        | [![diml][diml-badge]][diml-url]                                                              | DIML parser                                                            |
+| [domrs]                       | [![domrs][domrs-badge]][domrs-url]                                                           | Document builder and serializer                                        |
+| [exit‑with]                   | [![exit‑with][exit-with-badge]][exit-with-url]                                               | Exit with code, stdout & stderr                                        |
+| [htop]                        | [![htop][htop-badge]][htop-url]                                                              | HTML to PDF converter                                                  |
+| [kivi]                        | [![kivi][kivi-badge]][kivi-url]                                                              | Key-value pair with key and value in separate lines                    |
+| [magg]                        | [![magg][magg-badge]][magg-url]                                                              | Opinionated tools for Rust devs                                        |
+| [mdbook‑yapp]                 | [![mdbook‑yapp][mdbook-yapp-badge]][mdbook-yapp-url]                                         | mdBook preprocessor for simple text replacements                       |
+| [myers]                       | [![myers][myers-badge]][myers-url]                                                           | A file comparison program                                              |
+| [normalized‑line‑endings]     | [![normalized‑line‑endings][normalized-line-endings-badge]][normalized-line-endings-url]     | Line endings normalizer                                                |
+| [palindronum]                 | [![palindronum][palindronum-badge]][palindronum-url]                                         | Number palindromes                                                     |
+| [renumber]                    | [![renumber][renumber-badge]][renumber-url]                                                  | Renumber Rust tests or benchmarks                                      |
+| [scidec]                      | [![scidec][scidec-badge]][scidec-url]                                                        | Scientific number converter                                            |
+| [sedi]                        | [![sedi][sedi-badge]][sedi-url]                                                              | Inplace stream editor                                                  |
+| [task‑commander]              | [![task‑commander][task-commander-badge]][task-commander-url]                                | TaskCommander                                                          |
+| [tokens]                      | [![tokens][tokens-badge]][tokens-url]                                                        | Whitespace and quoted-strings tokenizer                                |
+| [univer]                      | [![univer][univer-badge]][univer-url]                                                        | Unified versions publisher                                             |
+| [wasmarin]                    | [![wasmarin][wasmarin-badge]][wasmarin-url]                                                  | WebAssembly runtime for decision contracts                             |
 
 [anch]: https://github.com/EngosSoftware/anch.git
 [anch-badge]: https://img.shields.io/crates/v/anch.svg
@@ -297,6 +298,10 @@
 [dagis]: https://github.com/EngosSoftware/dagis.git
 [dagis-badge]: https://img.shields.io/crates/v/dagis.svg
 [dagis-url]: https://crates.io/crates/dagis
+
+[dec‑number‑sys]: https://github.com/EngosSoftware/dec-number-sys.git
+[dec-number-sys-badge]: https://img.shields.io/crates/v/dec-number-sys.svg
+[dec-number-sys-url]: https://crates.io/crates/dec-number-sys
 
 [decimus]: https://github.com/EngosSoftware/decimus.git
 [decimus-badge]: https://img.shields.io/crates/v/decimus.svg
@@ -381,14 +386,9 @@
 
 ## https://github.com/wisbery
 
-| Name                 | Version                                                           |Description                                                             |
-|----------------------|-------------------------------------------------------------------|------------------------------------------------------------------------|
-| [dec‑number‑sys]     | [![dec‑number‑sys][dec-number-sys-badge]][dec-number-sys-url]     | Rust bindings for The decNumber C library by IBM Fellow Mike Cowlishaw |
-| [secel]              | [![secel][secel-badge]][secel-url]                                | SECEL parser                                                           |
-
-[dec‑number‑sys]: https://github.com/wisbery/dec-number-sys.git
-[dec-number-sys-badge]: https://img.shields.io/crates/v/dec-number-sys.svg
-[dec-number-sys-url]: https://crates.io/crates/dec-number-sys
+| Name    | Version                            |Description   |
+|---------|------------------------------------|--------------|
+| [secel] | [![secel][secel-badge]][secel-url] | SECEL parser |
 
 [secel]: https://github.com/wisbery/secel.git
 [secel-badge]: https://img.shields.io/crates/v/secel.svg
