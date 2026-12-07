@@ -384,14 +384,3 @@
 [wasmarin-url]: https://crates.io/crates/wasmarin
 
 
-## https://github.com/wisbery
-
-| Name    | Version                            |Description   |
-|---------|------------------------------------|--------------|
-| [secel] | [![secel][secel-badge]][secel-url] | SECEL parser |
-
-[secel]: https://github.com/wisbery/secel.git
-[secel-badge]: https://img.shields.io/crates/v/secel.svg
-[secel-url]: https://crates.io/crates/secel
-
-
